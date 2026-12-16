@@ -1,5 +1,4 @@
 mountpoints:
   /:
-    url: https://guides.adobe.com/eds-workers/your-user-name/your-repo-name/main/docs
+    url: https://guides.adobe.com/eds-workers/github/github.com/rpriyaraji/sap-privacy-statements-eds/main/docs
     type: markup
-
