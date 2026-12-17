@@ -1,5 +1,5 @@
 import { migrateTree } from "../utils.js";
-const treeData = [{"displayName":"[PrivacyStatement.Page.HTMLTitle.Title]","isMap":true,"children":[{"displayName":"Hero","url":"contents/privacy-test/maps/topics/ps-test-0001/hero"},{"displayName":"Welcome","url":"contents/privacy-test/maps/topics/ps-test-0001/section-1"},{"displayName":"Summary","url":"contents/privacy-test/maps/topics/ps-test-0001/section-2"},{"displayName":"Detailed information","url":"contents/privacy-test/maps/topics/ps-test-0001/section-3"}],"_key":"GUID-45e627b5-6a04-42f8-86bc-2dcbe27be390-en","publishSubfolder":"privacy-test"}]
+const treeData = [{"displayName":"Welcome","isMap":true,"children":[{"displayName":"Effective Date: January 1, 2027 (TEST DOCUMENT - NOT A REAL STATEMENT)","url":"contents/privacy-test/topics/ps-test-0001/hero"},{"displayName":"Welcome","url":"contents/privacy-test/topics/ps-test-0001/section-1"},{"displayName":"Summary","url":"contents/privacy-test/topics/ps-test-0001/section-2"},{"displayName":"Detailed information","url":"contents/privacy-test/topics/ps-test-0001/section-3"}],"_key":"GUID-45e627b5-6a04-42f8-86bc-2dcbe27be390-en","publishSubfolder":"privacy-test"}]
 const mapTitle = "sap-privacy-statements-eds-main"
 const isDesktop = window.matchMedia("(min-width: 900px)");
 
